@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-11-27T21:28:06Z",
+ "updated_at": "2026-11-28T20:20:37Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "n8V1TlUGGc4",
+   "title": "Minecraft Malware Lab",
+   "published": "2026-11-28T17:46:27Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
   {
    "id": "miTbC0c4ZCI",
    "title": "Vulnerability Disclosure: Validating AI Findings and Assessing CVE Scoring",
@@ -834,13 +841,6 @@
    "published": "2026-11-05T10:21:23Z",
    "channelId": "UC2TXq_t06Hjdr2g_KdKpHQg",
    "short": false
-  },
-  {
-   "id": "6BkHNbiRgLE",
-   "title": "Fighting PHP Zombies",
-   "published": "2026-11-04T19:00:36Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
   },
   {
    "id": "QH9Lh7wVZAg",
