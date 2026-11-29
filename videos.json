@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-11-28T20:20:37Z",
+ "updated_at": "2026-11-29T20:42:01Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "36eLVsqES1c",
+   "title": "Black Hat USA 2026 | Bye Bye AI: How We Hacked the AI Shopping Assistant of a Top 3 US Retailer",
+   "published": "2026-11-29T15:00:04Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
   {
    "id": "n8V1TlUGGc4",
    "title": "Minecraft Malware Lab",
@@ -862,13 +869,6 @@
    "published": "2026-11-04T15:16:19Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": true
-  },
-  {
-   "id": "7SCMgzQzsx8",
-   "title": "Understanding the Blast Radius of a Cryptographic Change",
-   "published": "2026-11-04T03:14:37Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
   },
   {
    "id": "6zG9mziUg84",
