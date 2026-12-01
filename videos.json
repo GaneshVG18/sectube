@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-11-29T20:42:01Z",
+ "updated_at": "2026-12-01T02:38:46Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "jpKo5huNNxY",
+   "title": "Do you pressure test / bench test your hackbots?",
+   "published": "2026-11-30T17:16:36Z",
+   "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
+   "short": false
+  },
+  {
+   "id": "YC8Bd7adoeY",
+   "title": "Never assume you're secure if your system has neighbours",
+   "published": "2026-11-30T16:15:00Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "abDF1dmWFdE",
+   "title": "We Hacked a Water Tower",
+   "published": "2026-11-30T16:00:10Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "i4FQmo2AN18",
+   "title": "Black Hat USA 2026 | GitHub Can Tell You're Being Hacked",
+   "published": "2026-11-30T14:00:16Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
   {
    "id": "36eLVsqES1c",
    "title": "Black Hat USA 2026 | Bye Bye AI: How We Hacked the AI Shopping Assistant of a Top 3 US Retailer",
@@ -570,13 +598,6 @@
    "short": false
   },
   {
-   "id": "5XrJSSBfGow",
-   "title": "Cloud Hacking w/ Nick Copi (Ep. 200)",
-   "published": "2026-11-12T11:00:29Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": false
-  },
-  {
    "id": "_MSFGF0XI6Q",
    "title": "Veterans Day Cybersecurity Livestream | PowerShell Course Preview",
    "published": "2026-11-12T06:03:33Z",
@@ -815,13 +836,6 @@
    "short": false
   },
   {
-   "id": "zY0CAOjufAU",
-   "title": "My Minecraft Mod needs Quarantine",
-   "published": "2026-11-05T14:00:09Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
-  },
-  {
    "id": "CFoihHrELJ0",
    "title": "Introducing Burp AT at enterprise scale: deeper testing across your applications",
    "published": "2026-11-05T11:00:02Z",
@@ -847,13 +861,6 @@
    "title": "DHCP 26 - Taking Apart A Telekom Router",
    "published": "2026-11-05T10:21:23Z",
    "channelId": "UC2TXq_t06Hjdr2g_KdKpHQg",
-   "short": false
-  },
-  {
-   "id": "QH9Lh7wVZAg",
-   "title": "Fromage-Gate: Old-School Hacking Tactics vs. French Supermarkets",
-   "published": "2026-11-04T18:47:35Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
   },
   {
@@ -2031,13 +2038,6 @@
    "published": "2023-12-31T14:47:36Z",
    "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
    "short": true
-  },
-  {
-   "id": "uKXUhA2Oycc",
-   "title": "What an experience! Getting a Christmas tree from our own piece of land. #movingupnorth!",
-   "published": "2023-12-24T19:51:01Z",
-   "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
-   "short": false
   },
   {
    "id": "D8UGlvBubkA",
