@@ -1,7 +1,56 @@
 {
- "updated_at": "2026-12-01T02:38:46Z",
+ "updated_at": "2026-12-02T03:05:18Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "TTIwavbvKy8",
+   "title": "Ask a CISO: How Important Are Cloud Skills?",
+   "published": "2026-12-01T19:28:20Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": true
+  },
+  {
+   "id": "J1DpMXlboWA",
+   "title": "Minecraft Meets Infosec",
+   "published": "2026-12-01T18:26:47Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "cmRi26X8i00",
+   "title": "ContinuumCon in 2027!",
+   "published": "2026-12-01T18:04:26Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "IXnybpmxpPU",
+   "title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+   "published": "2026-12-01T17:37:39Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
+  {
+   "id": "7FUmUMH4BTo",
+   "title": "Blowing up your Minecraft server with XSS like a creeper",
+   "published": "2026-12-01T16:30:28Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "c9PXZNY2zQ8",
+   "title": "Payload Podcast 013 - Catchup",
+   "published": "2026-12-01T16:27:26Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "blajkSyrXfE",
+   "title": "Black Hat USA 2026 | Turning Enterprise Update Servers Into Backdoor Factories (0_o)",
+   "published": "2026-12-01T15:00:02Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
   {
    "id": "jpKo5huNNxY",
    "title": "Do you pressure test / bench test your hackbots?",
@@ -535,20 +584,6 @@
    "short": false
   },
   {
-   "id": "bmoCcesBvI4",
-   "title": "Black Hat USA 2026 | AI and the Future of Cyber Defense Panel",
-   "published": "2026-11-13T23:02:56Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
-  },
-  {
-   "id": "MspRSCAb6uI",
-   "title": "Black Hat USA 2026 | ChatMate: Remote Prompt Execution on AI Assistants through Sandbox Escaping",
-   "published": "2026-11-13T23:00:40Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
-  },
-  {
    "id": "-mhIHhRz2Ew",
    "title": "ClickFix Data Staging",
    "published": "2026-11-13T17:03:31Z",
@@ -566,13 +601,6 @@
    "id": "HtJqnEEH60I",
    "title": "He dumped ALL patients' sensitive data",
    "published": "2026-11-13T16:00:19Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
-   "id": "qCcrRh16Wgg",
-   "title": "Bug bounty is still 80%+ profit if you're a dedicated hacker",
-   "published": "2026-11-12T16:30:29Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
   },
@@ -773,24 +801,10 @@
    "short": true
   },
   {
-   "id": "gCyYXURQCNw",
-   "title": "ClickFix Gets Sneaky",
-   "published": "2026-11-06T17:01:25Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
    "id": "ErB1SRcksDc",
    "title": "SSH situation is insane",
    "published": "2026-11-06T14:09:43Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
-   "short": false
-  },
-  {
-   "id": "xGpIgLJ9ZIM",
-   "title": "A Database of Malware (in Minecraft)",
-   "published": "2026-11-06T14:00:18Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": false
   },
   {
@@ -799,13 +813,6 @@
    "published": "2026-11-06T13:51:53Z",
    "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
    "short": false
-  },
-  {
-   "id": "KdMdEwLbQ8M",
-   "title": "Dissecting PHP Vulnerabilities with AI",
-   "published": "2026-11-05T19:00:14Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
   },
   {
    "id": "kMe6WMN86Tw",
@@ -1169,13 +1176,6 @@
    "title": "Google just paid a $90,000 bounty for this vulnerability",
    "published": "2026-10-13T19:46:33Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": true
-  },
-  {
-   "id": "zuYAEM7zpkU",
-   "title": "Why You Need to Know the Software Development Lifecycle (SDLC)",
-   "published": "2026-10-13T15:00:31Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": true
   },
   {
