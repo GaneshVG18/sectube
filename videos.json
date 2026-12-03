@@ -1,7 +1,84 @@
 {
- "updated_at": "2026-12-02T03:05:18Z",
+ "updated_at": "2026-12-03T07:51:20Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "tWIv2mgeLxw",
+   "title": "Hey, it's been a while.",
+   "published": "2026-12-02T23:02:44Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "5ZysmA0dhrw",
+   "title": "Make S3 serve your PNG as HTML",
+   "published": "2026-12-02T16:15:31Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "879EIM6As1g",
+   "title": "Staying on Track: Automotive & Embedded Security in a Rapidly Changing World | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:26:52Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "2EeC4jNnPbQ",
+   "title": "Agents Gone Wild | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:24:53Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "LNg0C6CFdJw",
+   "title": "Can AI actually do detection engineering? | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:22:11Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "98ZFzW8IiU0",
+   "title": "The Bot-Fraud Industrial Complex: How Automation Is Scaling Online Abuse | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:19:02Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "TB_K6lbA1co",
+   "title": "Day 2: Pwn the Hub, Own the Home: Breaking Home Assistant at Pwn2Own | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:10:51Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "3UjUIGcvOto",
+   "title": "Day 2: Hostile Inference: A Tale of Exploiting Docker Model Runner | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:07:00Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "12sCC48EIbc",
+   "title": "Day 2: Security as a Natural Law | Nullcon Berlin 2026",
+   "published": "2026-12-02T14:02:37Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "Ht4ZKwkuE7c",
+   "title": "CXO Track: Can You Buy Cyber Resilience? | Nullcon Berlin 2026",
+   "published": "2026-12-02T13:57:00Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "NAtepmcIztQ",
+   "title": "DMA-After-Free: Exploiting a Stale IOMMU TLB for Privilege Escalation | Nullcon Berlin 2026",
+   "published": "2026-12-02T13:32:11Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
   {
    "id": "TTIwavbvKy8",
    "title": "Ask a CISO: How Important Are Cloud Skills?",
@@ -598,13 +675,6 @@
    "short": false
   },
   {
-   "id": "HtJqnEEH60I",
-   "title": "He dumped ALL patients' sensitive data",
-   "published": "2026-11-13T16:00:19Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "Z3xvjzlDWd8",
    "title": "they found 1000 vulnerabilities in the linux kernel..",
    "published": "2026-11-12T14:08:52Z",
@@ -792,13 +862,6 @@
    "published": "2026-11-06T22:47:51Z",
    "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
    "short": false
-  },
-  {
-   "id": "PSDdF_Naz_M",
-   "title": "Next Steps for PHP",
-   "published": "2026-11-06T19:00:05Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
   },
   {
    "id": "ErB1SRcksDc",
@@ -1114,13 +1177,6 @@
    "published": "2026-10-22T15:22:06Z",
    "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
    "short": true
-  },
-  {
-   "id": "-w0p51n4BQc",
-   "title": "Webinar - Group Policy Objects: An Active Directory Attacker's Best Friend ft. Wilfried & Hugo",
-   "published": "2026-10-22T12:53:30Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
   },
   {
    "id": "7CiZmq2llDg",
@@ -1540,62 +1596,6 @@
    "title": "Where have I gone?",
    "published": "2026-06-24T13:24:10Z",
    "channelId": "UCZDyl7G-Lq-EMVO8PfDFp9g",
-   "short": false
-  },
-  {
-   "id": "F9R0qTPdw2w",
-   "title": "Ai, Deception And Deepfakes When Trust Becomes The Primary Attack Surface",
-   "published": "2026-05-26T21:47:55Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "VE43LxyfEB8",
-   "title": "Cloud Resilience Simplified Less Data, Stronger Security",
-   "published": "2026-05-26T21:46:48Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "ml2EkwX2mp4",
-   "title": "Demystifying Driver Research A Systematic Approach For Vulnerability Hunting",
-   "published": "2026-05-26T21:46:04Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "JPG0DsjtMVU",
-   "title": "Dpdpa In Action Designing A 72 Hour Breach Response That Actually Works",
-   "published": "2026-05-26T21:16:16Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "_P9gciWAjds",
-   "title": "Regulation, Resilience and Reality: How CXOs Navigate the Compliance Security Trade-Off",
-   "published": "2026-05-26T21:13:21Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "TflR0wBf7v0",
-   "title": "Securing The Model Context Protocol Defense Strategies For Ai Tool Ecosystems",
-   "published": "2026-05-26T20:42:10Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "dlXm8kNUN38",
-   "title": "Stealthy Data Exfiltration Exploiting Tls Handshake With Next Generation Firewalls",
-   "published": "2026-05-26T20:40:33Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "HAtou3R_dxc",
-   "title": "The Ciso Equation Authority, Accountability, And Survival In The Modern Enterprise",
-   "published": "2026-05-26T20:39:13Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
    "short": false
   },
   {
