@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-04T08:03:39Z",
+ "updated_at": "2026-12-04T21:00:09Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "n_q3sQCAxWY",
+   "title": "SecTor 2026 Highlights",
+   "published": "2026-12-04T19:50:43Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
+  {
+   "id": "GX-jicl6zig",
+   "title": "Minecraft VM Interface",
+   "published": "2026-12-04T16:51:16Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "KQuBjW5uKWc",
+   "title": "Do what the hackbots avoid and you'll beat them",
+   "published": "2026-12-04T15:15:09Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "cmRi26X8i00",
    "title": "ContinuumCon in 2027!",
@@ -514,13 +535,6 @@
    "short": true
   },
   {
-   "id": "S_zJ7hAFZtk",
-   "title": "Ads' Critical AWS Dispatcher RCE",
-   "published": "2026-11-17T16:15:38Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "L1wDoS3QXqY",
    "title": "OpenAI Found 1,000 Linux kernel bugs",
    "published": "2026-11-17T14:23:38Z",
@@ -531,13 +545,6 @@
    "id": "A8H06BYjEq4",
    "title": "Black Hat USA 2026 | Threat Modeling LLMs: The PHANTOM-B model",
    "published": "2026-11-17T14:00:03Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
-  },
-  {
-   "id": "5HpphRnlzxk",
-   "title": "Black Hat USA 2026 | LANJack: Turning Ads into IoT Recon Tools",
-   "published": "2026-11-16T23:10:02Z",
    "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
   },
@@ -748,13 +755,6 @@
    "id": "F4duxQ4mMrg",
    "title": "Taking your PHP Website Offline",
    "published": "2026-11-07T19:00:30Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
-   "id": "9FVcrVMnZNw",
-   "title": "AI Security Boundaries",
-   "published": "2026-11-07T17:57:28Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": true
   },
