@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-03T07:51:20Z",
+ "updated_at": "2026-12-04T08:03:39Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "cmRi26X8i00",
+   "title": "ContinuumCon in 2027!",
+   "published": "2026-12-04T06:49:27Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "TRp1TyHHvoI",
+   "title": "Did AI Just Crack Encryption?",
+   "published": "2026-12-03T17:16:12Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": false
+  },
+  {
+   "id": "QV5RuaBeoVw",
+   "title": "Capturing flags with only a phone and AI",
+   "published": "2026-12-03T16:15:16Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "IOv-4OipdBg",
+   "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
+   "published": "2026-12-03T11:00:07Z",
+   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+   "short": false
+  },
   {
    "id": "tWIv2mgeLxw",
    "title": "Hey, it's been a while.",
@@ -92,13 +120,6 @@
    "published": "2026-12-01T18:26:47Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": true
-  },
-  {
-   "id": "cmRi26X8i00",
-   "title": "ContinuumCon in 2027!",
-   "published": "2026-12-01T18:04:26Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
   },
   {
    "id": "IXnybpmxpPU",
@@ -525,13 +546,6 @@
    "title": "Minecraft Malware Research",
    "published": "2026-11-16T18:22:21Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
-   "id": "Rc_n9lrvREk",
-   "title": "We just hired the most chaotic host we could find xD",
-   "published": "2026-11-16T16:30:14Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
   },
   {
@@ -1165,13 +1179,6 @@
    "short": false
   },
   {
-   "id": "QRABrn606LE",
-   "title": "php situation is insane",
-   "published": "2026-10-22T17:23:12Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
-   "short": false
-  },
-  {
    "id": "5USn1bdtvJU",
    "title": "In Singapore for a few days hanging out with hackers and having a good time.",
    "published": "2026-10-22T15:22:06Z",
@@ -1351,13 +1358,6 @@
    "title": "How do we want to pay? #ds26",
    "published": "2026-10-08T14:35:28Z",
    "channelId": "UC2TXq_t06Hjdr2g_KdKpHQg",
-   "short": false
-  },
-  {
-   "id": "uoYslOzW7Sk",
-   "title": "I Gave Claude Access to My Hacking Traffic",
-   "published": "2026-10-05T12:45:15Z",
-   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
    "short": false
   },
   {
