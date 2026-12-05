@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-04T21:00:09Z",
+ "updated_at": "2026-12-05T20:42:17Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "rI9NxqZYffE",
+   "title": "HackThebox - Bedside",
+   "published": "2026-12-05T15:04:11Z",
+   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
+   "short": false
+  },
+  {
+   "id": "miTbC0c4ZCI",
+   "title": "Vulnerability Disclosure: Validating AI Findings and Assessing CVE Scoring",
+   "published": "2026-12-05T08:33:00Z",
+   "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
+   "short": false
+  },
   {
    "id": "n_q3sQCAxWY",
    "title": "SecTor 2026 Highlights",
@@ -211,13 +225,6 @@
    "published": "2026-11-28T17:46:27Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": true
-  },
-  {
-   "id": "miTbC0c4ZCI",
-   "title": "Vulnerability Disclosure: Validating AI Findings and Assessing CVE Scoring",
-   "published": "2026-11-27T18:38:26Z",
-   "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
-   "short": false
   },
   {
    "id": "7mwF_lMEB98",
@@ -1547,13 +1554,6 @@
    "title": "Building the First Public Linux UEFI Bootkit Framework, with Alejandro Vazquez",
    "published": "2026-08-01T07:52:22Z",
    "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
-   "short": false
-  },
-  {
-   "id": "GZf2Dj6pb0I",
-   "title": "HackTheBox - Fries",
-   "published": "2026-07-25T15:00:24Z",
-   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
    "short": false
   },
   {
