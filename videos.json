@@ -1,7 +1,140 @@
 {
- "updated_at": "2026-12-06T20:43:47Z",
+ "updated_at": "2026-12-08T02:19:29Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "pNwNOTSywgc",
+   "title": "DEF CON SG1 - PSV - Engineering Vuln Discovery w Large Code Models: TitanCA Experience - Yikun Li",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "oGVGGmGP4Pw",
+   "title": "DEF CON SG1 - PSV - Covert Channels to Impact: Detect C2, Strengthen Natl Resilience - Brad Woodberg",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "_2GQgrAnYmM",
+   "title": "DEF CON SG1 - PSV - Scale the Pyramid: Automating Malware Analysis w Karton & MCPs - Ng Yoon Yik",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "Wv6DYa-xzd0",
+   "title": "DEF CON SG1 - PSV - Composable PET Zoo Blueprint for Cross-Agency Safety Analytics - Miguel Felipe",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "WslzMbFhhbE",
+   "title": "DEF CON SG1- PSV - Our Fight Against Scams - Assistant Commissioner of Police Aileen Yap",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "P8hKC4XgYmo",
+   "title": "DEF CON SG1 - PSV - Invisible Hands Hijacking AI Browsers - Gal Zror",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "OXMU1EGiRD0",
+   "title": "DEF CON SG1 - PSV - Prompt Injection to Full Compromise - Gal Zror",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "NXA1PXYxJC4",
+   "title": "DEF CON SG1 - PSV - Scams @ Scale: Defending Public Safety w Agentic Micro-SOCs - Vinay Sachidananda",
+   "published": "2026-12-08T02:06:34Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "0XQob9CtVNM",
+   "title": "DEF CON SG1 - PSV - Strengthening Public Safety as a CVE Numbering Authority - Stacy Ng",
+   "published": "2026-12-08T02:06:31Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "IlLZ4SErfLQ",
+   "title": "DEF CON SG1 - PSV- Exploring Dark Side of AI Assistants in Evolving Public Safety Threats - Xin Wei",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "CyjuMpqIgYI",
+   "title": "DEF CON SG1 - PSV - Breaking Vision-Language Models: Automated Attacks on AI Perception - M Soumik",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "BYSkzxdGUpk",
+   "title": "DEF CON SG1 - PSV - Glass Screens to Crime Scenes: Platform Power & Digital Threats in SG - Panel",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "2fWTSJpW5Ho",
+   "title": "DEF CON SG1 - PSV - Socio-Econ Fallout: Financial Cyberattacks as Public Safety Threat - Zhihao Zhou",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "1z3vmn74lPk",
+   "title": "DEF CON SG1 - PSV - Hunting with just a PDF, with just one click? - Georgia Chua",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "0ReMhwB_S1I",
+   "title": "DEF CON SG1 - PSV - Public Safety Consequence of Embedded Vulns - Muhamed Bin Abbas, Goh Weihan",
+   "published": "2026-12-08T02:06:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "Qsh7MimQoVs",
+   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+   "published": "2026-12-07T17:30:13Z",
+   "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
+   "short": false
+  },
+  {
+   "id": "-b2jCL6Cio8",
+   "title": "How We Built the NOC",
+   "published": "2026-12-07T17:15:00Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
+  {
+   "id": "v4LfwrgUpus",
+   "title": "This tip changed how they hack forever",
+   "published": "2026-12-07T16:00:03Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "1jygR80A9Hs",
+   "title": "I Hosted My First Hacker Conference With Live Targets",
+   "published": "2026-12-07T13:45:09Z",
+   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+   "short": false
+  },
   {
    "id": "pqTjVXF_1jc",
    "title": "Cybersecurity Never Stops",
@@ -179,7 +312,7 @@
   },
   {
    "id": "c9PXZNY2zQ8",
-   "title": "Payload Podcast 013 - Catchup",
+   "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
    "published": "2026-12-01T16:27:26Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": false
@@ -514,13 +647,6 @@
    "short": false
   },
   {
-   "id": "1RTj_-s9Nec",
-   "title": "Mark it as \"informational\" today but a critical will bite you in the future",
-   "published": "2026-11-18T16:15:13Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "J9PVAxAVC7Q",
    "title": "Is This Bug Pattern Even Possible Anymore?",
    "published": "2026-11-18T16:00:36Z",
@@ -554,13 +680,6 @@
    "published": "2026-11-17T14:23:38Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": true
-  },
-  {
-   "id": "A8H06BYjEq4",
-   "title": "Black Hat USA 2026 | Threat Modeling LLMs: The PHANTOM-B model",
-   "published": "2026-11-17T14:00:03Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
   },
   {
    "id": "-m7pPKq-f2o",
@@ -777,111 +896,6 @@
    "title": "Off By One Security: Open Session!",
    "published": "2026-11-07T09:05:34Z",
    "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
-   "short": false
-  },
-  {
-   "id": "yGlZAL_M2SU",
-   "title": "DEF CON 34 - Main - How Dealer Installed AntiTheft System Exposes 1M+ Cars - A Schulman, J Yu, Y Wei",
-   "published": "2026-11-06T22:48:20Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "ltwLEu0otaY",
-   "title": "DEF CON 34 - Main - Bird Hunting Season The Final Flight - Jon Gaines",
-   "published": "2026-11-06T22:48:10Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "lDrpgYYXGtA",
-   "title": "DEF CON 34 - Aerospace - Behind the Badge SAOv3, Open Sourcing Aerospace Village ISS Badge - Panel",
-   "published": "2026-11-06T22:48:06Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "IFMOtEqqF1A",
-   "title": "DEF CON 34 - BugBounty - How Cache Poisoning Led to Critical Acct Takeover in TikTok's Web - G Chong",
-   "published": "2026-11-06T22:48:06Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "9YsizCh9oiA",
-   "title": "DEF CON 34 - Main - C2YA Inside the Adversary's Inbox - Vitaly Simonovich",
-   "published": "2026-11-06T22:48:05Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "_FKX5hDwgVE",
-   "title": "DEF CON 34 - Main - Breaking Local AI Runtimes Exploiting llama cpp & Ollama - V Tokarev, O Itach",
-   "published": "2026-11-06T22:47:52Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "MgiNgdg4gAA",
-   "title": "DEF CON 34 - AppSec - A Billion User Blast Radius Owning ChatGPT’s Secure Sandbox - Simcha Kosman",
-   "published": "2026-11-06T22:47:52Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "UmtBaddxd3I",
-   "title": "DEF CON 34 - Main - A Provider for the MOFia Distributed Post Ex Capabilities - Steven Flores",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "T5A2qE0lHBc",
-   "title": "DEF CON 34 - BioHack - AIRGAP BREACHED - David Castillo-Cornejo, Matthew Woslum, Zee Zinck",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "SQxuyxqVyDI",
-   "title": "DEF CON 34 - Main - Breaking the Ethereum Phone From BootROM to Wallet Signing Keys - Guanxing Wen",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "RNVNVLBKBWQ",
-   "title": "DEF CON 34 - Main - Certified Re-Pwned Escalating All the Way Up -Daniel Monzon, Eric Labrador",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "CJQ3SJnK-Pw",
-   "title": "DEF CON 34 - BugBounty - Finding Prompt Injection Vulns via Mutated Prompt Gen - B Steele, A Garg",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "8ewe-9hf-tA",
-   "title": "DEF CON 34 - Main - Defender’s Dilemma Releasing Dual-Use AI Models as Capabilities Climb - Panel",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "6U7cWKZzQBc",
-   "title": "DEF CON 34 - Main - Beyond the Ceremony - The 2026 Passkey Attack Surface - Matteo Giordano",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "0pJet2AADxM",
-   "title": "DEF CON 34 - BugBounty - AI Nightmare Hacking at 0 Hour - Pedro Paniago",
-   "published": "2026-11-06T22:47:51Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
    "short": false
   },
   {
@@ -1305,13 +1319,6 @@
    "short": true
   },
   {
-   "id": "3nQ78ShxYJE",
-   "title": "Classic server-side request forgery… but make it AI!",
-   "published": "2026-10-09T07:31:27Z",
-   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": true
-  },
-  {
    "id": "zXgQvrO33VQ",
    "title": "Prototype Fund: Version 3.0, here we go! #ds26",
    "published": "2026-10-08T14:35:29Z",
@@ -1427,13 +1434,6 @@
    "id": "nrrAva4-SDE",
    "title": "OpenAI paid $6,500 for this bug! #shorts",
    "published": "2026-09-27T21:54:50Z",
-   "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
-   "short": true
-  },
-  {
-   "id": "aKjcb1PhErg",
-   "title": "Gaining access to OpenAI's monorepo through ChatGPT #short",
-   "published": "2026-09-27T10:54:28Z",
    "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
    "short": true
   },
