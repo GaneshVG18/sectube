@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-08T02:19:29Z",
+ "updated_at": "2026-12-08T18:48:39Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "tzsInx2b0wY",
+   "title": "Industrial Control Logic",
+   "published": "2026-12-08T17:06:13Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "8ZnX12PK_2E",
+   "title": "AI CAN'T Think Critically",
+   "published": "2026-12-08T16:00:15Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "cP4kxei1W6o",
+   "title": "New Free PowerShell Course From TCM Security!",
+   "published": "2026-12-08T16:00:06Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": false
+  },
+  {
+   "id": "c9PXZNY2zQ8",
+   "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+   "published": "2026-12-08T06:34:36Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
   {
    "id": "pNwNOTSywgc",
    "title": "DEF CON SG1 - PSV - Engineering Vuln Discovery w Large Code Models: TitanCA Experience - Yikun Li",
@@ -309,13 +337,6 @@
    "published": "2026-12-01T16:30:28Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
-  },
-  {
-   "id": "c9PXZNY2zQ8",
-   "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
-   "published": "2026-12-01T16:27:26Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
   },
   {
    "id": "blajkSyrXfE",
@@ -640,13 +661,6 @@
    "short": false
   },
   {
-   "id": "Tpu0xskSV-E",
-   "title": "The bomb inside your inbox w/ Gareth Heyes (Ep. 201)",
-   "published": "2026-11-19T11:00:07Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": false
-  },
-  {
    "id": "J9PVAxAVC7Q",
    "title": "Is This Bug Pattern Even Possible Anymore?",
    "published": "2026-11-18T16:00:36Z",
@@ -869,13 +883,6 @@
    "published": "2026-11-10T13:54:16Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": false
-  },
-  {
-   "id": "yydGYEnRKzg",
-   "title": "ClickFix Cache Trick",
-   "published": "2026-11-09T14:37:32Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
   },
   {
    "id": "DhdJBwVZp5M",
@@ -1245,13 +1252,6 @@
    "id": "DbxyX0UZ0XE",
    "title": "CTF Walkthrough: The Cuckoo's Log",
    "published": "2026-10-16T16:00:37Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
-   "short": false
-  },
-  {
-   "id": "mYGWolSb3wU",
-   "title": "Purple Team Incident Adventure | TCM Community Live | Cybersecurity",
-   "published": "2026-10-15T05:10:04Z",
    "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": false
   },
