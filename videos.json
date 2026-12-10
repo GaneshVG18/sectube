@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-10T03:21:12Z",
+ "updated_at": "2026-12-10T23:08:54Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "_fiQfXfkjbk",
+   "title": "this bug is a HUGE deal #hacking #cyber #windows #sysadmin #linux",
+   "published": "2026-12-10T19:14:35Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": true
+  },
+  {
+   "id": "L3HsdJaWm-k",
+   "title": "Who never wanted to give up everything to chase a dream",
+   "published": "2026-12-10T16:00:04Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "hLVZKCFgVxw",
+   "title": "Feeding Claude 1500 Reports (Ep.203)",
+   "published": "2026-12-10T11:00:02Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": false
+  },
   {
    "id": "Eke_k_YRpM4",
    "title": "DC35 Call for Artists",
@@ -549,13 +570,6 @@
    "short": false
   },
   {
-   "id": "9-QQsKxuLpY",
-   "title": "Stealthy hack to bypass ASLR protection",
-   "published": "2026-11-23T16:45:31Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "a8X3SZR7qig",
    "title": "Black Hat USA 2026 | Beam Me Up, Luke: A Review of Teleport Attack Scenarios",
    "published": "2026-11-23T15:45:38Z",
@@ -638,13 +652,6 @@
    "published": "2026-11-20T16:15:31Z",
    "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
-  },
-  {
-   "id": "28dM2Df2yu4",
-   "title": "We live for chains like this!",
-   "published": "2026-11-20T15:30:12Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
   },
   {
    "id": "eoE8WQALJrc",
@@ -1120,13 +1127,6 @@
    "title": "The $2,000 php2shell Challenge Was Unexploitable",
    "published": "2026-10-26T18:49:46Z",
    "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
-   "short": false
-  },
-  {
-   "id": "IhA9Ikkd3MI",
-   "title": "They Knew About This Exploit for 8 Years.",
-   "published": "2026-10-26T13:31:14Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": false
   },
   {
