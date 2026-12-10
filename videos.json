@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-08T18:48:39Z",
+ "updated_at": "2026-12-10T03:21:12Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "Eke_k_YRpM4",
+   "title": "DC35 Call for Artists",
+   "published": "2026-12-09T20:57:24Z",
+   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
+   "short": false
+  },
+  {
+   "id": "Tr6yWDB0f0c",
+   "title": "Patching NemesIIS Isn't Enough",
+   "published": "2026-12-09T20:00:30Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "wQmqdYomwac",
+   "title": "nemesIIS",
+   "published": "2026-12-09T18:49:19Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "1jUbTGX5UMM",
+   "title": "Using AI doesn't have to make you dumber",
+   "published": "2026-12-09T16:00:09Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "tzsInx2b0wY",
    "title": "Industrial Control Logic",
@@ -90,13 +118,6 @@
    "id": "0XQob9CtVNM",
    "title": "DEF CON SG1 - PSV - Strengthening Public Safety as a CVE Numbering Authority - Stacy Ng",
    "published": "2026-12-08T02:06:31Z",
-   "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
-   "short": false
-  },
-  {
-   "id": "IlLZ4SErfLQ",
-   "title": "DEF CON SG1 - PSV- Exploring Dark Side of AI Assistants in Evolving Public Safety Threats - Xin Wei",
-   "published": "2026-12-08T02:06:24Z",
    "channelId": "UC6Om9kAkl32dWlDSNlDS9Iw",
    "short": false
   },
@@ -633,13 +654,6 @@
    "short": true
   },
   {
-   "id": "ipEYB-rxOjk",
-   "title": "Getting SUED by a company you hacked really is a hacker horror story",
-   "published": "2026-11-19T16:00:13Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "ZjcyRr-f5Pc",
    "title": "java situation is insane",
    "published": "2026-11-19T15:46:15Z",
@@ -829,13 +843,6 @@
    "short": false
   },
   {
-   "id": "-mhIHhRz2Ew",
-   "title": "ClickFix Data Staging",
-   "published": "2026-11-13T17:03:31Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
    "id": "jWD9lrXTmXE",
    "title": "DEF CON CTF Walkthrough: Web Exploitation",
    "published": "2026-11-13T17:00:32Z",
@@ -876,13 +883,6 @@
    "published": "2026-11-10T16:00:34Z",
    "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": true
-  },
-  {
-   "id": "Q-e9L6ECpgM",
-   "title": "Payload Podcast 013 - Catchup",
-   "published": "2026-11-10T13:54:16Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
   },
   {
    "id": "DhdJBwVZp5M",
