@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-10T23:08:54Z",
+ "updated_at": "2026-12-11T15:25:13Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "uOl963VB3oA",
+   "title": "This Malware Hides Inside a Google DNS Lookup",
+   "published": "2026-12-11T14:00:22Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
   {
    "id": "_fiQfXfkjbk",
    "title": "this bug is a HUGE deal #hacking #cyber #windows #sysadmin #linux",
@@ -714,13 +721,6 @@
    "title": "OpenAI Found 1,000 Linux kernel bugs",
    "published": "2026-11-17T14:23:38Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
-   "short": true
-  },
-  {
-   "id": "-m7pPKq-f2o",
-   "title": "Minecraft Malware Research",
-   "published": "2026-11-16T18:22:21Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": true
   },
   {
