@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-11T15:25:13Z",
+ "updated_at": "2026-12-12T09:46:46Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "flV3-o_aCkA",
+   "title": "This Happened While We Were Distracted By AI News..",
+   "published": "2026-12-11T18:26:43Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": false
+  },
+  {
+   "id": "38doGobtS88",
+   "title": "God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems",
+   "published": "2026-12-11T16:53:06Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
+  {
+   "id": "TNzjxU_yfbY",
+   "title": "CrocoRat Delivery Trick",
+   "published": "2026-12-11T16:33:15Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "bjT93NoS_ZA",
+   "title": "OSINT Capture the Flag!",
+   "published": "2026-12-11T15:57:00Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
   {
    "id": "uOl963VB3oA",
    "title": "This Malware Hides Inside a Google DNS Lookup",
@@ -612,13 +640,6 @@
    "short": false
   },
   {
-   "id": "Oj-vfKqtoik",
-   "title": "Minecraft Security Sandbox",
-   "published": "2026-11-21T15:01:31Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
    "id": "w2A52-dhO9E",
    "title": "HackTheBox - PingPong",
    "published": "2026-11-21T15:00:18Z",
@@ -661,13 +682,6 @@
    "short": false
   },
   {
-   "id": "eoE8WQALJrc",
-   "title": "Minecraft Malware Lab",
-   "published": "2026-11-19T16:50:42Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
    "id": "ZjcyRr-f5Pc",
    "title": "java situation is insane",
    "published": "2026-11-19T15:46:15Z",
@@ -694,13 +708,6 @@
    "published": "2026-11-18T16:00:36Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": true
-  },
-  {
-   "id": "bERmUEJhWFM",
-   "title": "Black Hat USA 2026 | Can AI Do Novel Security Research? Meet the HTTP Terminator",
-   "published": "2026-11-18T15:15:36Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
   },
   {
    "id": "d0Gbgucbzb0",
@@ -1057,13 +1064,6 @@
    "title": "Builders & Breakers | No more AI SLOP reports - Daniel Stenberg on AI reports",
    "published": "2026-10-30T08:49:27Z",
    "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
-   "short": false
-  },
-  {
-   "id": "7h7FYGF7tuQ",
-   "title": "Reverse Engineering Proves What We Suspected All Along..",
-   "published": "2026-10-29T13:52:38Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": false
   },
   {
