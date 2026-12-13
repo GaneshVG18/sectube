@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-12T09:46:46Z",
+ "updated_at": "2026-12-13T04:41:24Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "5SMxQaghDhU",
+   "title": "HackTheBox - Connected",
+   "published": "2026-12-12T15:00:10Z",
+   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
+   "short": false
+  },
   {
    "id": "flV3-o_aCkA",
    "title": "This Happened While We Were Distracted By AI News..",
@@ -1540,13 +1547,6 @@
    "title": "Failure is Not an Option! A Reliable Process to Exploit STM32F2/F4 Microcontrollers, with Joe Grand",
    "published": "2026-08-08T08:23:33Z",
    "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
-   "short": false
-  },
-  {
-   "id": "qmkQ6IghMOE",
-   "title": "HackTheBox - Kobold",
-   "published": "2026-08-01T15:00:52Z",
-   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
    "short": false
   },
   {
