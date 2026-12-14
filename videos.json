@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-13T04:41:24Z",
+ "updated_at": "2026-12-14T14:32:32Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "SdQw__yalaw",
+   "title": "I Hacked an AI Code Sandbox (Claude vs DeepSeek)",
+   "published": "2026-12-14T13:45:17Z",
+   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+   "short": false
+  },
   {
    "id": "5SMxQaghDhU",
    "title": "HackTheBox - Connected",
@@ -1316,13 +1323,6 @@
    "title": "I tend to sauna 2-3 days a week, it have made wonders for my recovery. #sauna #mobilesauna #vlog",
    "published": "2026-10-09T19:28:17Z",
    "channelId": "UCQN2DsjnYH60SFBIA6IkNwg",
-   "short": true
-  },
-  {
-   "id": "uID6Ne48ENo",
-   "title": "Vercel paid a $50,000 bounty! 👀👀",
-   "published": "2026-10-09T07:33:13Z",
-   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
    "short": true
   },
   {
