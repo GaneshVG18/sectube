@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-14T14:32:32Z",
+ "updated_at": "2026-12-15T14:10:57Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "AFCkfNi4eHQ",
+   "title": "Malware Packaging Explained",
+   "published": "2026-12-14T18:55:25Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "piWtHg9KbQM",
+   "title": "Forbidden? The API disagrees...",
+   "published": "2026-12-14T16:45:27Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "SdQw__yalaw",
    "title": "I Hacked an AI Code Sandbox (Claude vs DeepSeek)",
@@ -560,20 +574,6 @@
    "title": "6 Cybersecurity Interview Mistakes to Avoid!",
    "published": "2026-11-24T16:54:26Z",
    "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
-   "short": true
-  },
-  {
-   "id": "HtlAZphgVG8",
-   "title": "Minecraft Security Chicken",
-   "published": "2026-11-24T16:52:49Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
-   "id": "mXcoiOrCv0c",
-   "title": "I Turned a HostAPD Injection Into an Arbitrary File Read",
-   "published": "2026-11-24T16:30:16Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
   },
   {
