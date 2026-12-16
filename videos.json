@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-16T08:42:41Z",
+ "updated_at": "2026-12-16T21:14:58Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "Z7rI-vjfLvo",
+   "title": "Stripe as C2?",
+   "published": "2026-12-16T19:50:07Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "3qHNhxZPB_Y",
+   "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
+   "published": "2026-12-16T17:01:34Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": false
+  },
+  {
+   "id": "azGAdBZnBXI",
+   "title": "Beeps and Patches: arbitrary code execution on Meta Ray-Ban",
+   "published": "2026-12-16T16:30:28Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "15MdCc-m720",
+   "title": "From BLIND to full disclosure",
+   "published": "2026-12-16T16:30:19Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "gbT5toNqTTo",
+   "title": "Feature drop: Burp MCP",
+   "published": "2026-12-16T15:54:01Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
+  {
+   "id": "UOmlck8Q148",
+   "title": "AI Copilot is Leaking Data",
+   "published": "2026-12-16T14:00:39Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "1Wr-ofTIT8s",
+   "title": "NemesIIS added to CISA KEV live on stream",
+   "published": "2026-12-16T13:42:49Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "Wjzp6RrDUI4",
+   "title": "Security Check: Rewinding iOS Virtualisation for Spyware Analysis",
+   "published": "2026-12-16T12:46:54Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "xJFccyjegRk",
+   "title": "Owning the Uplink: An Excursion into COTS Satellite Hardware",
+   "published": "2026-12-16T12:38:38Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
   {
    "id": "1Crx8nIHX40",
    "title": "Beyond Certs: Cybersecurity Projects Worth Doing",
@@ -451,13 +514,6 @@
    "short": true
   },
   {
-   "id": "J1DpMXlboWA",
-   "title": "Minecraft Meets Infosec",
-   "published": "2026-12-01T18:26:47Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
    "id": "IXnybpmxpPU",
    "title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
    "published": "2026-12-01T17:37:39Z",
@@ -493,13 +549,6 @@
    "short": true
   },
   {
-   "id": "abDF1dmWFdE",
-   "title": "We Hacked a Water Tower",
-   "published": "2026-11-30T16:00:10Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
-  },
-  {
    "id": "i4FQmo2AN18",
    "title": "Black Hat USA 2026 | GitHub Can Tell You're Being Hacked",
    "published": "2026-11-30T14:00:16Z",
@@ -512,13 +561,6 @@
    "published": "2026-11-29T15:00:04Z",
    "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
-  },
-  {
-   "id": "n8V1TlUGGc4",
-   "title": "Minecraft Malware Lab",
-   "published": "2026-11-28T17:46:27Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
   },
   {
    "id": "7mwF_lMEB98",
@@ -554,13 +596,6 @@
    "published": "2026-11-26T16:00:39Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
-  },
-  {
-   "id": "UEE0sOgX5WY",
-   "title": "Getting Started in Bug Bounty (Ep. 202)",
-   "published": "2026-11-26T11:00:08Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": false
   },
   {
    "id": "htKWOg1Sqtw",
@@ -608,27 +643,6 @@
    "id": "ynae-AO55ck",
    "title": "Keynote: The Agent Always Says Yes. How it feels to be a meat proxy | Nullcon Berlin 2026",
    "published": "2026-11-24T09:14:54Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "X-ppGXJBtDQ",
-   "title": "Talk: Taking Control of GRUB: Building a Linux UEFI Bootkit | Nullcon Berlin 2026",
-   "published": "2026-11-24T09:11:13Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "G1-BPf8wvMQ",
-   "title": "Talk: Hypervisor? IDS? A silent Head Unit takeover with physical impact on | Nullcon Berlin 2026",
-   "published": "2026-11-24T09:07:45Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "OUmoSTySnQ8",
-   "title": "Talk: Pay 2 Win: What Anti-Cheat Catches That Your EDR Doesn’t | Nullcon Berlin 2026",
-   "published": "2026-11-24T09:04:08Z",
    "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
    "short": false
   },
@@ -1240,13 +1254,6 @@
    "published": "2026-10-22T00:44:29Z",
    "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
    "short": false
-  },
-  {
-   "id": "Tx82oBkxWko",
-   "title": "What Does a GRC Cybersecurity Professional Do?",
-   "published": "2026-10-20T16:00:08Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
-   "short": true
   },
   {
    "id": "N3RIC0_fO0g",
@@ -1919,13 +1926,6 @@
    "published": "2025-04-28T09:33:21Z",
    "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
-  },
-  {
-   "id": "m4UArMW28xM",
-   "title": "Using and creating AI extensions for Burp Suite Professional",
-   "published": "2025-04-15T11:03:35Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
-   "short": true
   },
   {
    "id": "KIgaZb_IjHU",
