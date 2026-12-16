@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-15T14:10:57Z",
+ "updated_at": "2026-12-16T08:42:41Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "1Crx8nIHX40",
+   "title": "Beyond Certs: Cybersecurity Projects Worth Doing",
+   "published": "2026-12-15T17:00:29Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": true
+  },
+  {
+   "id": "H2PmQhC1WiM",
+   "title": "Do not overlook CSS bugs",
+   "published": "2026-12-15T16:30:35Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "xTHAp7ZrZto",
+   "title": "A router exploitation journey: From breaking into my ISP router to finding a MediaTek kernel 0day",
+   "published": "2026-12-15T15:30:26Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "eLZFqia41pE",
+   "title": "CXO Track: Beyond the Bug: The Reality of Cybersecurity Research",
+   "published": "2026-12-15T14:19:16Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
   {
    "id": "AFCkfNi4eHQ",
    "title": "Malware Packaging Explained",
@@ -549,13 +577,6 @@
    "short": false
   },
   {
-   "id": "tKS6SBbFW0I",
-   "title": "This prompt unlocks Cyber GPT Pro Max",
-   "published": "2026-11-25T16:15:38Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "rfUO_MeTyv0",
    "title": "OWASP Global Board of Directors - November 2026 Board Meeting",
    "published": "2026-11-24T21:45:53Z",
@@ -608,13 +629,6 @@
    "id": "OUmoSTySnQ8",
    "title": "Talk: Pay 2 Win: What Anti-Cheat Catches That Your EDR Doesn’t | Nullcon Berlin 2026",
    "published": "2026-11-24T09:04:08Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "vZjnUh-4dqA",
-   "title": "Talk: From Phone Farms to Cloud Phones: Industrialised Abuse at Mobile Scale | Nullcon Berlin 2026",
-   "published": "2026-11-24T08:55:39Z",
    "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
    "short": false
   },
@@ -1095,13 +1109,6 @@
    "short": true
   },
   {
-   "id": "MbSrYUgoFik",
-   "title": "Nullcon Call For Papers Workshop | Make Your Security Research Stand Out",
-   "published": "2026-10-28T04:12:48Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
    "id": "ozaSVLDMhGI",
    "title": "Is AI Security a Real Career?",
    "published": "2026-10-27T16:00:02Z",
@@ -1260,13 +1267,6 @@
    "title": "HackTheBox - Eloquia",
    "published": "2026-10-17T15:00:22Z",
    "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
-   "short": false
-  },
-  {
-   "id": "DbxyX0UZ0XE",
-   "title": "CTF Walkthrough: The Cuckoo's Log",
-   "published": "2026-10-16T16:00:37Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": false
   },
   {
