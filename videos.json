@@ -1,20 +1,41 @@
 {
- "updated_at": "2026-12-16T21:14:58Z",
+ "updated_at": "2026-12-17T13:29:12Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "-2PUC8hFXhQ",
+   "title": "Backdooring Codex w/ Worty & Madder (Ep.204)",
+   "published": "2026-12-17T11:00:22Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": false
+  },
+  {
+   "id": "knQjQi1Lalk",
+   "title": "Agency, AI, and Accountability: An On-site Special from Black Hat Europe 2026",
+   "published": "2026-12-17T10:00:31Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": false
+  },
+  {
+   "id": "OqHdWEuZ1r8",
+   "title": "Still Not Over Berlin! | Nullcon Berlin 2026",
+   "published": "2026-12-17T08:48:47Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": false
+  },
+  {
+   "id": "3qHNhxZPB_Y",
+   "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
+   "published": "2026-12-17T05:59:16Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": false
+  },
   {
    "id": "Z7rI-vjfLvo",
    "title": "Stripe as C2?",
    "published": "2026-12-16T19:50:07Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": true
-  },
-  {
-   "id": "3qHNhxZPB_Y",
-   "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
-   "published": "2026-12-16T17:01:34Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
-   "short": false
   },
   {
    "id": "azGAdBZnBXI",
@@ -55,13 +76,6 @@
    "id": "Wjzp6RrDUI4",
    "title": "Security Check: Rewinding iOS Virtualisation for Spyware Analysis",
    "published": "2026-12-16T12:46:54Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
-   "id": "xJFccyjegRk",
-   "title": "Owning the Uplink: An Excursion into COTS Satellite Hardware",
-   "published": "2026-12-16T12:38:38Z",
    "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
    "short": false
   },
@@ -591,13 +605,6 @@
    "short": false
   },
   {
-   "id": "4hzKNgyOYP0",
-   "title": "Sometimes we just need to brute force it irl",
-   "published": "2026-11-26T16:00:39Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "htKWOg1Sqtw",
    "title": "Real Folks of Cyber | Cyber with Nelia | DITL",
    "published": "2026-11-26T06:12:47Z",
@@ -736,13 +743,6 @@
    "published": "2026-11-19T15:37:24Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": true
-  },
-  {
-   "id": "G-pFmwvADbY",
-   "title": "Black Hat USA 2026 | GPUBreach: Privilege Escalation Attacks on GPUs Using Rowhammer",
-   "published": "2026-11-19T15:00:06Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
-   "short": false
   },
   {
    "id": "J9PVAxAVC7Q",
