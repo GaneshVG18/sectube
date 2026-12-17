@@ -1,10 +1,38 @@
 {
- "updated_at": "2026-12-17T13:29:12Z",
+ "updated_at": "2026-12-17T22:15:56Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
   {
+   "id": "r1t-ZLr0bKg",
+   "title": "Hacky Holidays Giveaway Stream",
+   "published": "2026-12-17T19:45:54Z",
+   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+   "short": false
+  },
+  {
+   "id": "bjT93NoS_ZA",
+   "title": "OSINT Capture the Flag!",
+   "published": "2026-12-17T19:07:00Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": false
+  },
+  {
+   "id": "qIvl8BtdRZI",
+   "title": "AI agents can have attention deficit too",
+   "published": "2026-12-17T16:30:17Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "51OkNlkiupI",
+   "title": "Feature drop: Tab layouts",
+   "published": "2026-12-17T15:00:54Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
+  {
    "id": "-2PUC8hFXhQ",
-   "title": "Backdooring Codex w/ Worty & Madder (Ep.204)",
+   "title": "Backdooring Codex w/ Worty & Madder (Ep. 204)",
    "published": "2026-12-17T11:00:22Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": false
@@ -157,13 +185,6 @@
    "short": true
   },
   {
-   "id": "bjT93NoS_ZA",
-   "title": "OSINT Capture the Flag!",
-   "published": "2026-12-11T15:57:00Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
-  },
-  {
    "id": "uOl963VB3oA",
    "title": "This Malware Hides Inside a Google DNS Lookup",
    "published": "2026-12-11T14:00:22Z",
@@ -186,7 +207,7 @@
   },
   {
    "id": "hLVZKCFgVxw",
-   "title": "Feeding Claude 1500 Reports (Ep.203)",
+   "title": "Feeding Claude 1500 Reports (Ep. 203)",
    "published": "2026-12-10T11:00:02Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": false
@@ -582,13 +603,6 @@
    "published": "2026-11-27T17:00:03Z",
    "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": false
-  },
-  {
-   "id": "ghkJ5aERzG4",
-   "title": "Have you ever found an RCESrf? 🏄‍♂️",
-   "published": "2026-11-27T16:00:00Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
   },
   {
    "id": "4WAqCqWb-SY",
@@ -1298,13 +1312,6 @@
    "short": false
   },
   {
-   "id": "z5wQNqQ-e6M",
-   "title": "I Built a Hackbot for Less Than $250",
-   "published": "2026-10-12T12:45:16Z",
-   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": false
-  },
-  {
    "id": "XRqQjK345zo",
    "title": "HackTheBox - DevHub",
    "published": "2026-10-10T15:00:21Z",
@@ -1917,13 +1924,6 @@
    "id": "u3GX4LgMdHQ",
    "title": "Burp Suite: Introducing Custom Actions",
    "published": "2025-05-16T12:19:08Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
-   "short": false
-  },
-  {
-   "id": "XtkXHCG4RL8",
-   "title": "Introducing the Bambda Library",
-   "published": "2025-04-28T09:33:21Z",
    "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
   },
