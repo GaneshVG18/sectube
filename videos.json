@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-18T13:01:48Z",
+ "updated_at": "2026-12-18T22:12:48Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "DlWI9qUow4c",
+   "title": "PHP situation just got worse (sort of)",
+   "published": "2026-12-18T17:46:50Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": false
+  },
+  {
+   "id": "lRlCsscD8bc",
+   "title": "How to make AI agents speak your language",
+   "published": "2026-12-18T16:30:28Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "r1t-ZLr0bKg",
    "title": "Hacky Holidays Giveaway Stream",
@@ -577,13 +591,6 @@
    "short": false
   },
   {
-   "id": "YC8Bd7adoeY",
-   "title": "Never assume you're secure if your system has neighbours",
-   "published": "2026-11-30T16:15:00Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
-  },
-  {
    "id": "i4FQmo2AN18",
    "title": "Black Hat USA 2026 | GitHub Can Tell You're Being Hacked",
    "published": "2026-11-30T14:00:16Z",
@@ -1085,13 +1092,6 @@
    "title": "I Rebuilt a Real World MCP Bug. Can AI Find It?",
    "published": "2026-11-02T15:00:00Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": false
-  },
-  {
-   "id": "m4gx5YoRYfM",
-   "title": "This Isn't Possible...",
-   "published": "2026-11-02T13:46:54Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": false
   },
   {
