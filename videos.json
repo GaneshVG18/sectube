@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-18T22:12:48Z",
+ "updated_at": "2026-12-19T21:29:48Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "cK5fpqPtX6E",
+   "title": "Catching ClickFix Chains",
+   "published": "2026-12-19T17:46:21Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "EfUhsfSs1Ug",
+   "title": "Feature drop: Decoder recipes",
+   "published": "2026-12-19T15:00:44Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
+  {
+   "id": "ipwxobkLiEA",
+   "title": "HackTheBox - Enigma",
+   "published": "2026-12-19T15:00:00Z",
+   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
+   "short": false
+  },
   {
    "id": "DlWI9qUow4c",
    "title": "PHP situation just got worse (sort of)",
@@ -476,13 +497,6 @@
    "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
    "published": "2026-12-03T11:00:07Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": false
-  },
-  {
-   "id": "tWIv2mgeLxw",
-   "title": "Hey, it's been a while.",
-   "published": "2026-12-02T23:02:44Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
    "short": false
   },
   {
@@ -1550,13 +1564,6 @@
    "short": false
   },
   {
-   "id": "WW1Xd6OK0O0",
-   "title": "HackTheBox - Helix",
-   "published": "2026-08-08T15:00:21Z",
-   "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
-   "short": false
-  },
-  {
    "id": "5Z3rUOm9MLc",
    "title": "Failure is Not an Option! A Reliable Process to Exploit STM32F2/F4 Microcontrollers, with Joe Grand",
    "published": "2026-08-08T08:23:33Z",
@@ -1919,13 +1926,6 @@
    "published": "2025-05-21T10:15:07Z",
    "channelId": "UCZDyl7G-Lq-EMVO8PfDFp9g",
    "short": true
-  },
-  {
-   "id": "u3GX4LgMdHQ",
-   "title": "Burp Suite: Introducing Custom Actions",
-   "published": "2025-05-16T12:19:08Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
-   "short": false
   },
   {
    "id": "KIgaZb_IjHU",
