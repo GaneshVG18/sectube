@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-19T21:29:48Z",
+ "updated_at": "2026-12-20T21:47:09Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "qgrZ2Em2sp8",
+   "title": "DNS TXT Staging",
+   "published": "2026-12-20T17:02:48Z",
+   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
+   "short": true
+  },
+  {
+   "id": "ZL6qStlo2-Q",
+   "title": "Feature drop: The new Comparer",
+   "published": "2026-12-20T15:00:40Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
   {
    "id": "cK5fpqPtX6E",
    "title": "Catching ClickFix Chains",
@@ -470,13 +484,6 @@
    "published": "2026-12-04T15:15:09Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
-  },
-  {
-   "id": "cmRi26X8i00",
-   "title": "ContinuumCon in 2027!",
-   "published": "2026-12-04T06:49:27Z",
-   "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": false
   },
   {
    "id": "TRp1TyHHvoI",
@@ -1911,13 +1918,6 @@
    "title": "RCE via deserialization with a class allowlist bypass and DNS exfiltration with Arthur Aires",
    "published": "2025-05-28T10:29:52Z",
    "channelId": "UCZDyl7G-Lq-EMVO8PfDFp9g",
-   "short": false
-  },
-  {
-   "id": "mgmUZ9odkvU",
-   "title": "AMA: James Kettle on Burp Suite, AI & Security Research",
-   "published": "2025-05-27T10:48:44Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
   },
   {
