@@ -1,7 +1,56 @@
 {
- "updated_at": "2026-12-20T21:47:09Z",
+ "updated_at": "2026-12-21T15:49:13Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "4J6sZrAL23w",
+   "title": "Tales from the NOC: Behind the Mic",
+   "published": "2026-12-21T15:00:17Z",
+   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
+   "short": true
+  },
+  {
+   "id": "8AmtMwyo2VY",
+   "title": "Why Linux page cache vulnerabilities happen",
+   "published": "2026-12-21T14:58:57Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": true
+  },
+  {
+   "id": "5EK3MqeQqhI",
+   "title": "New Linux Dirty Wrap exploit gives root access",
+   "published": "2026-12-21T14:58:39Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": true
+  },
+  {
+   "id": "iLWl3edKKb8",
+   "title": "new linux exploit is insane",
+   "published": "2026-12-21T14:27:00Z",
+   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
+   "short": false
+  },
+  {
+   "id": "hRUOhAgLRxc",
+   "title": "Feature drop: Clipboard history",
+   "published": "2026-12-21T14:25:02Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
+  {
+   "id": "VafuT3TivvA",
+   "title": "I Made Over $500K Finding SSRF Bugs. Here’s Everything I Know.",
+   "published": "2026-12-21T13:45:14Z",
+   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+   "short": false
+  },
+  {
+   "id": "Tf0LIgJcpoo",
+   "title": "Nullcon Goa 2027 Is Coming! | India's Premier Hacking & Security Conference #nullconberlin2027",
+   "published": "2026-12-21T08:23:45Z",
+   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
+   "short": true
+  },
   {
    "id": "qgrZ2Em2sp8",
    "title": "DNS TXT Staging",
@@ -689,13 +738,6 @@
    "short": false
   },
   {
-   "id": "ynae-AO55ck",
-   "title": "Keynote: The Agent Always Says Yes. How it feels to be a meat proxy | Nullcon Berlin 2026",
-   "published": "2026-11-24T09:14:54Z",
-   "channelId": "UCI85JnsJEiKnkGiGBkqvZXw",
-   "short": false
-  },
-  {
    "id": "a8X3SZR7qig",
    "title": "Black Hat USA 2026 | Beam Me Up, Luke: A Review of Teleport Attack Scenarios",
    "published": "2026-11-23T15:45:38Z",
@@ -763,13 +805,6 @@
    "title": "the nginx situation is crazy",
    "published": "2026-11-20T17:19:19Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
-   "short": false
-  },
-  {
-   "id": "a5_vjGkrJYY",
-   "title": "Black Hat USA 2026 | Breaking Multi-Tenancy Over and Over, and What We Can Learn From This",
-   "published": "2026-11-20T16:15:31Z",
-   "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
   },
   {
@@ -948,13 +983,6 @@
    "short": false
   },
   {
-   "id": "Z3xvjzlDWd8",
-   "title": "they found 1000 vulnerabilities in the linux kernel..",
-   "published": "2026-11-12T14:08:52Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
-   "short": false
-  },
-  {
    "id": "h4--vD8txNo",
    "title": "Burp AT skills: CSP bypass",
    "published": "2026-11-12T13:36:24Z",
@@ -1001,13 +1029,6 @@
    "title": "Off By One Security: Open Session!",
    "published": "2026-11-07T09:05:34Z",
    "channelId": "UCc8gr33-DyCZ6gAmqdcyzgA",
-   "short": false
-  },
-  {
-   "id": "ErB1SRcksDc",
-   "title": "SSH situation is insane",
-   "published": "2026-11-06T14:09:43Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": false
   },
   {
@@ -1078,13 +1099,6 @@
    "title": "Meta paid a $300,000 bounty for this",
    "published": "2026-11-04T18:31:37Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": true
-  },
-  {
-   "id": "hxqfjFl-M08",
-   "title": "How Can We Make Sure AI Generated Code is Secure? @snyksec #sponsored #AISecurity",
-   "published": "2026-11-04T15:16:19Z",
-   "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": true
   },
   {
@@ -1310,13 +1324,6 @@
    "published": "2026-10-17T15:00:22Z",
    "channelId": "UCa6eh7gCkpPo5XXUDfygQQA",
    "short": false
-  },
-  {
-   "id": "9-7r-VpP1H8",
-   "title": "Google just paid a $90,000 bounty for this vulnerability",
-   "published": "2026-10-13T19:46:33Z",
-   "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": true
   },
   {
    "id": "OpftGw5vVms",
@@ -1889,13 +1896,6 @@
    "id": "sdtyclxY0Vo",
    "title": "How Burp AI is redefining AppSec with Burp Suite Creator, Dafydd Stuttard",
    "published": "2025-06-04T13:18:58Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
-   "short": false
-  },
-  {
-   "id": "s1i0j23cwJk",
-   "title": "Exploring Burp AI with the developers - Burp Suite Professional, but smarter",
-   "published": "2025-06-04T13:18:49Z",
    "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
   },
