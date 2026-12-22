@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-22T00:49:45Z",
+ "updated_at": "2026-12-22T23:19:52Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "UutwQRCQbYM",
+   "title": "Some SKILLs are more valuable than others",
+   "published": "2026-12-22T16:15:04Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "AbDP_oxPm58",
+   "title": "Ask a CISO: Learning Cybersecurity With AI",
+   "published": "2026-12-22T16:00:24Z",
+   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
+   "short": true
+  },
+  {
+   "id": "T_uUFnp0iaU",
+   "title": "Feature drop: Burp Suite Academy tab",
+   "published": "2026-12-22T14:23:41Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
   {
    "id": "Sd_UZhP5VOU",
    "title": "Creative ways to XSS you probably never thought of",
@@ -561,13 +582,6 @@
    "published": "2026-12-03T11:00:07Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
    "short": false
-  },
-  {
-   "id": "5ZysmA0dhrw",
-   "title": "Make S3 serve your PNG as HTML",
-   "published": "2026-12-02T16:15:31Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
   },
   {
    "id": "879EIM6As1g",
@@ -1169,13 +1183,6 @@
    "title": "Cloudflare is offering a $3,000 bounty for any unique PHO2SHELL bypass.",
    "published": "2026-10-28T18:22:37Z",
    "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
-   "short": true
-  },
-  {
-   "id": "ozaSVLDMhGI",
-   "title": "Is AI Security a Real Career?",
-   "published": "2026-10-27T16:00:02Z",
-   "channelId": "UC0ArlFuFYMpEewyRBzdLHiw",
    "short": true
   },
   {
@@ -1890,13 +1897,6 @@
    "title": "Bug bounty tools that actually land bugs with Arthur Aires",
    "published": "2025-06-10T14:33:45Z",
    "channelId": "UCZDyl7G-Lq-EMVO8PfDFp9g",
-   "short": false
-  },
-  {
-   "id": "sdtyclxY0Vo",
-   "title": "How Burp AI is redefining AppSec with Burp Suite Creator, Dafydd Stuttard",
-   "published": "2025-06-04T13:18:58Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
   },
   {
