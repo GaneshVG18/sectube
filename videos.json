@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-21T15:49:13Z",
+ "updated_at": "2026-12-22T00:49:45Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "Sd_UZhP5VOU",
+   "title": "Creative ways to XSS you probably never thought of",
+   "published": "2026-12-21T16:15:24Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "4J6sZrAL23w",
    "title": "Tales from the NOC: Behind the Mic",
@@ -638,13 +645,6 @@
    "published": "2026-12-01T17:37:39Z",
    "channelId": "UCJ6q9Ie29ajGqKApbLqfBOg",
    "short": false
-  },
-  {
-   "id": "7FUmUMH4BTo",
-   "title": "Blowing up your Minecraft server with XSS like a creeper",
-   "published": "2026-12-01T16:30:28Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
   },
   {
    "id": "blajkSyrXfE",
