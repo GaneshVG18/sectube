@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-23T14:03:37Z",
+ "updated_at": "2026-12-23T23:15:29Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "HwlEbdpXnKQ",
+   "title": "Use the right tool for the right task even if it makes you look crazy",
+   "published": "2026-12-23T16:15:15Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
   {
    "id": "1LyMCsXzvYc",
    "title": "Feature drop: Reflections in Repeater",
@@ -575,13 +582,6 @@
    "published": "2026-12-03T17:16:12Z",
    "channelId": "UC6biysICWOJ-C3P4Tyeggzg",
    "short": false
-  },
-  {
-   "id": "QV5RuaBeoVw",
-   "title": "Capturing flags with only a phone and AI",
-   "published": "2026-12-03T16:15:16Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
-   "short": true
   },
   {
    "id": "IOv-4OipdBg",
