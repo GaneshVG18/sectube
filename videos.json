@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-24T18:57:37Z",
+ "updated_at": "2026-12-25T18:51:10Z",
  "source": "YouTube channel RSS feeds",
  "videos": [
+  {
+   "id": "uX2XWZUaATg",
+   "title": "Getting banned like this almost sounds like a compliment",
+   "published": "2026-12-25T16:15:20Z",
+   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
+   "short": true
+  },
+  {
+   "id": "bw6ZTPRsuh0",
+   "title": "Feature drop: Burp Locator",
+   "published": "2026-12-25T14:01:25Z",
+   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
+   "short": true
+  },
   {
    "id": "6Wxq2WVEZdc",
    "title": "AI killed our passion for hacking? Of course not",
@@ -18,7 +32,7 @@
   },
   {
    "id": "C2zwArAUVgA",
-   "title": "Hacking Memories (Ep. 205)",
+   "title": "Skydive, Breaking Cloudflare, & Injecting memories (Ep. 205)",
    "published": "2026-12-24T11:00:15Z",
    "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": false
@@ -406,13 +420,6 @@
    "title": "Industrial Control Logic",
    "published": "2026-12-08T17:06:13Z",
    "channelId": "UCVeW9qkBjo3zosnqUbG7CFw",
-   "short": true
-  },
-  {
-   "id": "8ZnX12PK_2E",
-   "title": "AI CAN'T Think Critically",
-   "published": "2026-12-08T16:00:15Z",
-   "channelId": "UC6zbKG1pqq2do-_oa9QFliA",
    "short": true
   },
   {
@@ -1784,13 +1791,6 @@
    "id": "g06bdpAL5mQ",
    "title": "The Evolution of Burp AI",
    "published": "2025-10-31T14:16:29Z",
-   "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
-   "short": false
-  },
-  {
-   "id": "BAZ-z2fA8E4",
-   "title": "HTTP is supposed to be stateless...",
-   "published": "2025-10-22T13:36:21Z",
    "channelId": "UCkytgKNbJ0L1UuN1K27GAKA",
    "short": false
   },
